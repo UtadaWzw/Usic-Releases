@@ -1,0 +1,14 @@
+Usic
+
+This application contains modified code from LX Music Mobile:
+https://github.com/lyswhut/lx-music-mobile
+Upstream baseline: c7ea485b7c4009fb708c043b4003269ddbe1b54f (v1.9.4)
+Copyright (c) lyswhut and LX Music contributors.
+The upstream license is reproduced in LICENSE and in the Android application assets.
+
+Usic modifications include the application identity, interface and animations,
+source management interface, local library backup validation and recovery,
+cover palette extraction, and playback behavior changes.
+
+SaltPlayer 12.9.0 is a visual reference. This application is an independent
+project and is not an official release of SaltPlayer or LX Music.
