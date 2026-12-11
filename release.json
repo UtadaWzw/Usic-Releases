@@ -1,56 +1,56 @@
 {
   "format": "usic-release",
   "schemaVersion": 1,
-  "version": "0.1.0",
-  "tag": "v0.1.0",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
   "channel": "preview",
   "releaseDate": "2026-12-11",
   "applicationId": "app.usic.player",
   "minAndroidApi": 29,
   "signing": "android-debug",
-  "releaseUrl": "https://github.com/UtadaWzw/Usic-Releases/releases/tag/v0.1.0",
+  "releaseUrl": "https://github.com/UtadaWzw/Usic-Releases/releases/tag/v0.1.1",
   "sourceRepository": "https://github.com/UtadaWzw/Usic",
-  "sourceCommit": "8ada3206bebfa24a3c890ec2b249a9014b6c7e11",
+  "sourceCommit": "23bf34c664d26babdf219efd98889078f0b5c5c1",
   "assets": [
     {
       "abi": "universal",
-      "name": "usic-v0.1.0-universal.apk",
-      "versionCode": 1,
-      "size": 71266538,
-      "sha256": "adc2d4a8d6cd0b14ea0f14191debedb5042453442bbd28404438de9dbb406b7d",
-      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.0/usic-v0.1.0-universal.apk"
+      "name": "usic-v0.1.1-universal.apk",
+      "versionCode": 2000,
+      "size": 71267010,
+      "sha256": "2b8500545cafdb58b2643aa1853acfe430794444ddd0623ce915d22149a857b8",
+      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.1/usic-v0.1.1-universal.apk"
     },
     {
       "abi": "armeabi-v7a",
-      "name": "usic-v0.1.0-armeabi-v7a.apk",
-      "versionCode": 1001,
-      "size": 23727971,
-      "sha256": "b93ccc292f4dbe005afba71d2dce4a32c74b97154f3e999fe8843a4ade07bc75",
-      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.0/usic-v0.1.0-armeabi-v7a.apk"
-    },
-    {
-      "abi": "x86_64",
-      "name": "usic-v0.1.0-x86_64.apk",
-      "versionCode": 1004,
-      "size": 29390517,
-      "sha256": "61d8fe39858fc39243c5ecc8b925b899ea01d5b7bf38b733f6ee644676cb00d3",
-      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.0/usic-v0.1.0-x86_64.apk"
-    },
-    {
-      "abi": "x86",
-      "name": "usic-v0.1.0-x86.apk",
-      "versionCode": 1002,
-      "size": 28933139,
-      "sha256": "8de02e3ec5e365dd7b66dfede235497c93ab28a18e0018ec0f4888275dd6b7eb",
-      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.0/usic-v0.1.0-x86.apk"
+      "name": "usic-v0.1.1-armeabi-v7a.apk",
+      "versionCode": 2001,
+      "size": 23728439,
+      "sha256": "3ebbccf99002b3f578a54e27617d870bd36319a7abe88929b2eb3ac98e3dfd96",
+      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.1/usic-v0.1.1-armeabi-v7a.apk"
     },
     {
       "abi": "arm64-v8a",
-      "name": "usic-v0.1.0-arm64-v8a.apk",
-      "versionCode": 1003,
-      "size": 28623567,
-      "sha256": "55b4e69010e91f916b72b9336c5628fc699c3738b326e666fb052191c4ae5004",
-      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.0/usic-v0.1.0-arm64-v8a.apk"
+      "name": "usic-v0.1.1-arm64-v8a.apk",
+      "versionCode": 2003,
+      "size": 28624039,
+      "sha256": "3bc09a8ec1a898e82a77dff696429da7b9dcc9b9c7da5dffd71b62ae5e61557d",
+      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.1/usic-v0.1.1-arm64-v8a.apk"
+    },
+    {
+      "abi": "x86_64",
+      "name": "usic-v0.1.1-x86_64.apk",
+      "versionCode": 2004,
+      "size": 29390989,
+      "sha256": "e4f4c4ae0dac23322ace67f971939099385f800ee30b39a1513fed601dbba27b",
+      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.1/usic-v0.1.1-x86_64.apk"
+    },
+    {
+      "abi": "x86",
+      "name": "usic-v0.1.1-x86.apk",
+      "versionCode": 2002,
+      "size": 28933607,
+      "sha256": "06feff5e482a354aaa8bb0cdbe0d0804e7e631bf504425b7b5477ab8676ed9d5",
+      "url": "https://github.com/UtadaWzw/Usic-Releases/releases/download/v0.1.1/usic-v0.1.1-x86.apk"
     }
   ]
 }
